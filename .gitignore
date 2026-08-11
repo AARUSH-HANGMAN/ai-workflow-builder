@@ -1,0 +1,16 @@
+# Environment variables (contains secrets - never commit)
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
